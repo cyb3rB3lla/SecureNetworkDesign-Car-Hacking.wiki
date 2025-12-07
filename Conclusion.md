@@ -1,0 +1,2 @@
+This manual shows how to use HackRF devices to practically apply RF vehicle hacking techniques. The project illustrates how flaws in wireless communication systems can be used to interfere with or alter vehicle operations through comprehensive setup and operation guidelines.
+As technology evolves strong encryption, frequency hopping, and authentication methods must be given top priority by car manufacturers as technology advances in order to reduce these dangers and guarantee safer wireless systems for customers. 
